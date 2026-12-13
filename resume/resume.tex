@@ -1,0 +1,90 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=0.45in, bottom=0.45in, left=0.55in, right=0.55in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{noitemsep, topsep=1pt, leftmargin=1.4em}
+
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{6pt}{4pt}
+
+\newcommand{\entry}[4]{
+  \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill \textit{#4}
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{Anantha Harikrishnan}} \\
+  \vspace{2pt}
+  \href{mailto:ananth2614@gmail.com}{ananth2614@gmail.com} \quad|\quad
+  \href{https://www.linkedin.com/in/awn-k}{LinkedIn} \quad|\quad
+  \href{https://cickenchutney.github.io}{Website} \quad|\quad
+  \href{https://github.com/cickenchutney}{GitHub}
+\end{center}
+
+\section{Education}
+\entry{PENNSYLVANIA STATE UNIVERSITY}{Pennsylvania, USA}{B.S. in Mechanical Engineering \textbar\ GPA 3.20}{August 2023 -- December 2026}
+
+\section{Experience}
+\entry{The Pennsylvania State University}{Pennsylvania, USA}{Student Club Member}{September 2023 -- September 2025}
+\begin{itemize}
+  \item Developed a Chevrolet Bolt EV based autonomous vehicle.
+  \item Engineered a roof rack mounting system 18\% smaller, enhancing payload capacity and aerodynamics.
+  \item Integrated LiDAR and cameras, improving sensor efficiency by nearly 20\%.
+\end{itemize}
+
+\vspace{3pt}
+\entry{Penn State Hyperloop Development Club}{Pennsylvania, USA}{Director of Marketing and Outreach}{October 2024 -- Present}
+\begin{itemize}
+  \item Increased club membership by 40\% and established strategic industry partnerships.
+  \item Executed digital campaigns to strengthen club visibility and engagement.
+\end{itemize}
+
+\section{Projects}
+\entry{HILL CLIMB RACER, LIWA}{Abu Dhabi, UAE}{Powertrain, Cooling, Intake \& Exhaust Engineering}{}
+\begin{itemize}
+  \item Modified a 2015 Nissan Patrol Safari to produce 670 bhp and 800 lb-ft of torque at 4,500 RPM; increased displacement from 4.8L to 4.91L through precision cylinder boring.
+  \item Redesigned the VTC 4800 engine cooling system, reducing operating temperatures by 10\textdegree C and improving durability.
+  \item Engineered and evaluated 6 custom exhaust configurations to minimize backpressure.
+  \item Designed and simulated a custom air intake using AutoCAD and SolidWorks, improving airflow by 28\%.
+\end{itemize}
+
+\vspace{3pt}
+\entry{3-DOF ROBOTIC ARM}{Independent Project}{Mechatronics \& Embedded Firmware}{}
+\begin{itemize}
+  \item Engineered a 3D-printed robotic arm targeting a 350 mm reach and 0.5 kg payload.
+  \item Developed ESP32-S3 firmware for servo control and gripper actuation.
+  \item Designed custom spur gears and end-effector assemblies using CAD; integrated proximity sensing for object detection and manipulation.
+\end{itemize}
+
+\vspace{3pt}
+\entry{TAP DADDY \textbar\ NFC-ENABLED NETWORKING DEVICE}{Independent Project}{Hardware \& Product Design}{}
+\begin{itemize}
+  \item Developed a compact NFC-enabled keychain device for instant digital resume and LinkedIn sharing.
+  \item Implemented NDEF-based data encoding and validated smartphone compatibility at career fairs.
+\end{itemize}
+
+\vspace{3pt}
+\entry{SCANFORGE3D \textbar\ AUTOMATED LIDAR TO CAD PIPELINE}{Independent Project}{SwiftUI, ARKit, Open3D \& Python}{}
+\begin{itemize}
+  \item Developed an automated 3D scanning pipeline using iPhone LiDAR, SwiftUI, ARKit, and Python.
+  \item Implemented RGB-D sensor fusion and TSDF reconstruction with 2--5 mm voxel resolution, automated mesh repair, wireless transfer, and cloud storage.
+\end{itemize}
+
+\section{Skills}
+\textbf{Technical:} Simulink, Autodesk Fusion, SolidWorks, CATIA, AutoCAD, Codesys, ProjectLibre \\
+\textbf{Coding Languages:} Python, MATLAB, Swift
+
+\section{Leadership Roles}
+\entry{AR MARKETING AGENCY}{2024 -- Present}{Co-Founder}{}
+\begin{itemize}
+  \item Co-founded a marketing agency, acquiring 38 clients within four months.
+  \item Developed growth strategies that increased revenue by at least 20\% for 80\% of clients within their first month.
+\end{itemize}
+
+\end{document}
