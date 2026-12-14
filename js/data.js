@@ -258,10 +258,6 @@ window.PORTFOLIO_DATA = {
           caption: "Physical 3D-printed teal & purple paw-print NFC keychain prototype"
         },
         {
-          src: "./assets/img/tap-daddy-top.jpg",
-          caption: "Top-down CAD geometry of the custom geometric Tap Daddy emblem"
-        },
-        {
           src: "./assets/img/tap-daddy-iso.jpg",
           caption: "Isometric CAD render showing multi-depth extrusion and keyring loop"
         }
@@ -298,10 +294,6 @@ window.PORTFOLIO_DATA = {
         {
           src: "./assets/img/exam-glasses-plate.jpg",
           caption: "Bambu Studio print layout on the Textured PEI plate ready for same-day fabrication"
-        },
-        {
-          src: "./assets/img/exam-glasses-front.jpg",
-          caption: "Front CAD/slicer profile showing lightweight structural cutouts and nose bridge"
         }
       ],
       tags: ["Rapid Prototyping", "Bambu Studio", "CAD", "3D Printing", "Problem Solving"],
