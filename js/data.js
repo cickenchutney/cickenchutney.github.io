@@ -57,8 +57,8 @@ window.PORTFOLIO_DATA = {
       blurb: "Mechatronic assemblies, custom spur gears, sensor mounts, NFC hardware, and microcontroller code.",
       highlights: [
         "3-DOF Robotic Arm with ESP32-S3 & proximity sensing",
-        "Autonomous Bolt EV roof rack (-18% footprint, NDA-safe)",
-        "Tap Daddy NDEF NFC keychain prototypes"
+        "TE Connectivity Capstone: G3-PLC Smart Solar Monitoring",
+        "Autonomous Bolt EV roof rack (-18% footprint, NDA-safe)"
       ]
     },
     {
@@ -312,6 +312,46 @@ window.PORTFOLIO_DATA = {
           "Captured the lens contour and bridge spacing, then designed an organic, weight-saving frame with recessed lens seats.",
           "Sliced and printed the frame directly on a Bambu Textured PEI plate for fast turnaround and reliable bed adhesion.",
           "Bonded the salvaged prescription lenses into the fresh print and made it to the exam without missing a beat."
+        ]
+      }
+    },
+    {
+      id: "te-smart-solar",
+      title: "TE Connectivity Capstone: Smart Solar Monitoring",
+      subtitle: "Autonomous G3-PLC Data-Over-Power Telemetry System (200V Bus)",
+      location: "TE Connectivity Sponsor · Penn State",
+      category: "robotics",
+      categoryLabel: "Robotics & Hardware",
+      featured: true,
+      doodle: "bolt",
+      accent: "blue",
+      summary:
+        "5-engineer industry-sponsored capstone building battery-powered monitoring nodes that transmit irradiance, temperature, and SNR diagnostics directly over 110–220V solar power lines via G3-PLC.",
+      metrics: [
+        { value: "G3-PLC", label: "Data-over-Power" },
+        { value: "5–12 W", label: "Active Load/Node" },
+        { value: "5–12 hr", label: "74 Wh Runtime" },
+        { value: "$1,250", label: "Project Budget" }
+      ],
+      media: [
+        {
+          src: "./assets/img/te-solar-box.png",
+          caption: "Field-ready monitoring box integrating ADALM2000, Microchip PL460-EK, SAMD20-XPRO, Raspberry Pi 4B, and Omnicharge battery pack"
+        },
+        {
+          src: "./assets/img/te-solar-snr.png",
+          caption: "3D telemetry plot of per-carrier SNR across received G3-PLC packet sequences"
+        }
+      ],
+      tags: ["G3-PLC", "Raspberry Pi 4B", "SAMD20 / PL460", "ADALM2000", "Power Budgeting", "Hardware Packaging"],
+      deepDive: {
+        challenge:
+          "Utility-scale solar arrays need per-panel temperature, irradiance, and link-health diagnostics without running separate communication cabling alongside high-voltage DC/AC lines.",
+        solution: [
+          "Collaborated on a 5-member multidisciplinary team (MechE, CompE, CS, BioE) sponsored by TE Connectivity under a $1,250 BOM budget.",
+          "Engineered dual autonomous monitoring nodes pairing Microchip PL460-EK + SAMD20-XPRO PLC hardware with Raspberry Pi 4B, ADALM2000 waveform/noise injection, DS18B20 temperature sensors, and MC4-to-XT60i interconnects.",
+          "Performed component power-budgeting (5–12 W active load) and sized independent 20,000 mAh / 74 Wh (59 Wh usable) Omnicharge packs for 5–12 hours of field runtime inside ruggedized Mouser enclosures.",
+          "Validated packet link quality, carrier-index SNR heatmaps/3D plots, and interference resilience ahead of 200V MorningStar Solar Home field testing."
         ]
       }
     },
