@@ -279,16 +279,16 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "exam-glasses",
-      title: "Same-Day Exam Eyewear",
-      subtitle: "Rapid CAD-to-Print Emergency Glasses Saved Exam Day",
-      location: "Independent Rapid Prototype",
+      title: "Deadline Specs",
+      subtitle: "Same-Day 3D-Printed Rescue Frames on Exam Morning",
+      location: "Rapid Fabrication",
       category: "mechanical",
       categoryLabel: "Mechanical & Auto",
       featured: false,
       doodle: "spark",
       accent: "blue",
       summary:
-        "Broke my prescription glasses on the morning of an exam. Measured the lenses, modeled a lightweight cutout frame, sliced it in Bambu Studio, printed it, glued the lenses in, and wrote the exam on time.",
+        "Broke my prescription glasses on exam morning. Sourced an open-source frame STL, modified the lens dimensions to fit my exact lenses, printed it on a Bambu PEI plate, glued the lenses in, and took the exam.",
       metrics: [
         { value: "Same-Day", label: "Turnaround" },
         { value: "Bambu PEI", label: "Build Plate" },
@@ -301,16 +301,16 @@ window.PORTFOLIO_DATA = {
         },
         {
           src: "./assets/img/exam-glasses-front.jpg",
-          caption: "Front CAD/slicer profile showing lightweight structural cutouts and nose bridge"
+          caption: "Front slicer profile after modifying lens dimensions to match my prescription lenses"
         }
       ],
-      tags: ["Rapid Prototyping", "Bambu Studio", "CAD", "3D Printing", "Problem Solving"],
+      tags: ["Rapid Prototyping", "CAD Resizing", "Bambu Studio", "3D Printing", "Problem Solving"],
       deepDive: {
         challenge:
           "My glasses snapped right before an exam—no time to order replacements or visit an optometrist, and I needed clear vision immediately.",
         solution: [
-          "Captured the lens contour and bridge spacing, then designed an organic, weight-saving frame with recessed lens seats.",
-          "Sliced and printed the frame directly on a Bambu Textured PEI plate for fast turnaround and reliable bed adhesion.",
+          "Sourced an available frame design online, measured my salvaged prescription lenses, and adjusted the lens pocket dimensions and overall scaling to match my lenses.",
+          "Sliced and printed the adapted frame directly on a Bambu Textured PEI plate for fast turnaround and reliable bed adhesion.",
           "Bonded the salvaged prescription lenses into the fresh print and made it to the exam without missing a beat."
         ]
       }
