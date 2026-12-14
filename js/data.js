@@ -317,9 +317,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "te-smart-solar",
-      title: "TE Connectivity Capstone: Smart Solar Monitoring",
+      title: "TE Connectivity: Smart Solar Monitoring",
       subtitle: "Autonomous G3-PLC Data-Over-Power Telemetry System (200V Bus)",
-      location: "TE Connectivity Sponsor · Penn State",
+      location: "Senior Capstone · Penn State",
       category: "robotics",
       categoryLabel: "Robotics & Hardware",
       featured: true,

@@ -76,17 +76,17 @@
           <div class="growth-bars">
             <div class="bar-col">
               <div class="bar-val">38</div>
-              <div class="bar-fill" style="height:68px;background:var(--orange);"></div>
+              <div class="bar-fill" style="height:48px;background:var(--orange);"></div>
               <div class="bar-lbl">Clients (4 Mo)</div>
             </div>
             <div class="bar-col">
               <div class="bar-val">80%</div>
-              <div class="bar-fill" style="height:82px;background:var(--blue);"></div>
-              <div class="bar-lbl">>=20% Rev Lift</div>
+              <div class="bar-fill" style="height:60px;background:var(--blue);"></div>
+              <div class="bar-lbl">&ge;20% Rev Lift</div>
             </div>
             <div class="bar-col">
               <div class="bar-val">+40%</div>
-              <div class="bar-fill" style="height:54px;background:var(--emerald);"></div>
+              <div class="bar-fill" style="height:36px;background:var(--emerald);"></div>
               <div class="bar-lbl">Hyperloop Club</div>
             </div>
           </div>
