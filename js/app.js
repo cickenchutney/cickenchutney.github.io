@@ -108,7 +108,7 @@
       .join("");
   }
 
-  // Discipline Filter Tabs & Jack-of-All-Trades Banner
+  // Discipline Filter Tabs & Multidisciplinary Banner
   let activeDiscipline = "all";
   const tabsRoot = $("#filterTabs");
   const bannerRoot = $("#disciplineBanner");

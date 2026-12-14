@@ -5,10 +5,10 @@ window.PORTFOLIO_DATA = {
   profile: {
     name: "Anantha Harikrishnan",
     shortName: "Anantha H.",
-    tagline: "Mechanical Engineer • Robotics Builder • Full-Stack & Growth",
-    headline: "I build engines, robots, iOS apps & brands.",
+    tagline: "Mechanical Engineer • Robotics • Full-Stack & Growth",
+    headline: "Engineering hardware, software & real-world impact.",
     subheadline:
-      "Penn State Mechanical Engineering senior (Dec 2026) who refuses to stay in one lane—from 670 bhp desert hill-climb powertrains and 3-DOF robotic arms to iPhone LiDAR pipelines, civic AI apps, and a 38-client marketing agency.",
+      "Mechanical Engineering student at Pennsylvania State University driven by hands-on curiosity across disciplines—from 670 bhp desert hill-climb powertrains and 3-DOF robotic arms to iPhone LiDAR pipelines, civic AI apps, and a 38-client marketing agency.",
     location: "Pennsylvania, USA",
     university: "Pennsylvania State University",
     degree: "B.S. in Mechanical Engineering",
@@ -16,8 +16,6 @@ window.PORTFOLIO_DATA = {
     gradWindow: "Aug 2023 – Dec 2026",
     email: "ananth2614@gmail.com",
     linkedin: "https://www.linkedin.com/in/awn-k",
-    github: "https://github.com/cickenchutney",
-    website: "https://cickenchutney.github.io",
     resumeUrl: "./resume.pdf",
     avatar: "./assets/img/avatar-sketch.jpg"
   },
@@ -32,9 +30,9 @@ window.PORTFOLIO_DATA = {
   disciplines: [
     {
       id: "all",
-      label: "All-in-One",
-      badge: "Jack of All Trades",
-      blurb: "Hardware, firmware, computer vision, web apps, and growth strategy—built end-to-end.",
+      label: "All Disciplines",
+      badge: "Multidisciplinary Engineering",
+      blurb: "Bridging mechanical design, embedded hardware, software pipelines, and team leadership from concept to working prototype.",
       highlights: [
         "Concept-to-dyno & concept-to-print mechanical builds",
         "Embedded ESP32-S3, SwiftUI/ARKit & Python CV pipelines",
@@ -183,13 +181,6 @@ window.PORTFOLIO_DATA = {
       ],
       media: [],
       customVisual: "scanforge",
-      links: [
-        {
-          label: "View Repo on GitHub",
-          url: "https://github.com/cickenchutney/schinanagans",
-          primary: true
-        }
-      ],
       tags: ["SwiftUI", "ARKit", "Python", "FastAPI", "Open3D", "Trimesh"],
       deepDive: {
         challenge:
@@ -366,7 +357,7 @@ window.PORTFOLIO_DATA = {
       doodle: "rocket",
       accent: "amber",
       summary:
-        "The other half of the 'all-in-one' toolkit: grew Penn State Hyperloop membership by 40% as Director of Marketing & Outreach, and co-founded AR Marketing Agency—signing 38 clients in 4 months.",
+        "Beyond the workshop: grew Penn State Hyperloop membership by 40% as Director of Marketing & Outreach, and co-founded AR Marketing Agency—signing 38 clients in 4 months.",
       metrics: [
         { value: "38", label: "Clients in 4 Mo" },
         { value: "+20%", label: "Rev Lift (80% Clients)" },
